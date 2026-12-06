@@ -1,115 +1,369 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dishpedia - Privacy Policy</title>
-    <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px; line-height: 1.7; color: #333; }
-        h1 { color: #B4532A; }
-        h2 { color: #5C6B3C; margin-top: 2em; }
-        p { margin: 0.8em 0; }
-        .date { color: #888; font-size: 0.9em; }
-        .lang-switch { text-align: right; margin-bottom: 1em; }
-        .lang-btn { background: none; border: 2px solid #B4532A; border-radius: 6px; padding: 6px 16px; margin-left: 6px; cursor: pointer; font-size: 0.95em; color: #B4532A; font-weight: 600; transition: all 0.2s; }
-        .lang-btn.active { background: #B4532A; color: #fff; }
-        .lang-btn:hover { background: #B4532A; color: #fff; }
-        .lang-section { display: none; }
-        .lang-section.active { display: block; }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dishpedia — Gizlilik Politikası / Privacy Policy</title>
+<style>
+  :root{
+    --bg:#ffffff; --fg:#1b1b1f; --muted:#5b5f68; --line:#e2e4ea;
+    --accent:#7a4a1e; --card:#faf8f5;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#141416; --fg:#e7e6e9; --muted:#a2a5ae; --line:#2c2e34;
+           --accent:#e0a878; --card:#1c1d21; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);
+       font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+  .wrap{max-width:820px;margin:0 auto;padding:32px 16px 80px}
+  h1{font-size:1.7rem;line-height:1.25;margin:0 0 4px}
+  h2{font-size:1.18rem;margin:36px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+  h3{font-size:1rem;margin:22px 0 6px}
+  p,li{color:var(--fg)}
+  .meta{color:var(--muted);font-size:.9rem;margin:0 0 24px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;
+        padding:14px 18px;margin:18px 0}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.94rem}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:var(--card);font-weight:600}
+  a{color:var(--accent)}
+  code{background:var(--card);padding:1px 5px;border-radius:4px;font-size:.9em}
+  .lang{display:inline-block;margin:0 10px 0 0;font-size:.92rem}
+  hr{border:0;border-top:1px solid var(--line);margin:56px 0 0}
+  footer{color:var(--muted);font-size:.86rem;margin-top:28px}
+</style>
 </head>
 <body>
+<div class="wrap">
 
-<div class="lang-switch">
-    <button class="lang-btn active" onclick="switchLang('en')">English</button>
-    <button class="lang-btn" onclick="switchLang('tr')">Türkçe</button>
+<h1>Dishpedia — Gizlilik Politikası</h1>
+<p class="meta">
+  Son güncelleme: <strong>6 Aralık 2026</strong> · Uygulama kimliği:
+  <code>com.nihangokdemir.dishpedia</code><br>
+  <span class="lang"><a href="#tr">Türkçe</a></span>
+  <span class="lang"><a href="#en">English</a></span>
+</p>
+
+<div class="card">
+  <strong>Kısaca:</strong> Dishpedia hesap açmanızı istemez, adınızı veya e‑postanızı
+  toplamaz ve tarif verilerinizi bir sunucuya göndermez. Favorileriniz, alışveriş
+  listeniz ve tercihleriniz <strong>yalnızca telefonunuzda</strong> saklanır.
+  Uygulama reklam gösterir; reklamlar <strong>Yandex Mobile Ads (Yango Ads)</strong>
+  tarafından sunulur ve bunun için kişisel veri işlenmesine <strong>ilk açılışta
+  onayınız sorulur</strong>. İsteğe bağlı <strong>“Kamerayla tara”</strong> özelliğini
+  kullanırsanız, seçtiğiniz fotoğraf malzemelerin tanınması için internet üzerinden
+  Google'ın Gemini yapay zekâ hizmetine gönderilir (bkz. 2.3).
 </div>
 
-<!-- ENGLISH -->
-<div id="en" class="lang-section active">
-    <h1>Dishpedia — Privacy Policy</h1>
-    <p class="date">Last updated: August 13, 2026</p>
+<h2 id="tr">1. Veri sorumlusu ve iletişim</h2>
+<p>
+  Uygulamayı Google Play'de <strong>Nihan GÖKDEMİR</strong> hesabı yayımlar.
+  Gizlilikle ilgili her türlü soru, talep ve veri sahibi başvurusu için:
+  <a href="mailto:mehmetgokdemir@gmail.com">mehmetgokdemir@gmail.com</a>
+</p>
 
-    <h2>Introduction</h2>
-    <p>Dishpedia ("we", "our", "the app") is a food encyclopedia application developed by Nihan Gokdemir. We respect your privacy and are committed to protecting any information collected through our app. This Privacy Policy explains what data we collect, how we use it, and your choices.</p>
+<h2>2. Hangi veriler işleniyor?</h2>
 
-    <h2>Data We Collect</h2>
-    <p>Dishpedia is designed to work 100% offline and does not require any user account or login. We do not collect, store, or transmit any personal information such as your name, email address, phone number, or location.</p>
-    <p>All recipe data, bookmarks, notebooks, and shopping lists are stored locally on your device and are never sent to any server.</p>
+<h3>2.1 Yalnızca cihazınızda kalan veriler</h3>
+<p>
+  Aşağıdakiler cihazınızın yerel veritabanında (Room) ve yerel tercih dosyasında
+  (SharedPreferences) tutulur. Bu veriler <strong>hiçbir sunucuya gönderilmez</strong>,
+  tarafımızca görülmez ve üçüncü taraflarla paylaşılmaz. Uygulamayı kaldırdığınızda
+  birlikte silinirler.
+</p>
+<ul>
+  <li>Favorilere eklediğiniz yemekler</li>
+  <li>Alışveriş listesi girdileri ve işaretlemeleri</li>
+  <li>Son görüntülenen yemekler</li>
+  <li>Dil, tema ve porsiyon tercihi</li>
+  <li>Reklam onayı tercihiniz</li>
+  <li>Ödüllü reklam karşılığı kazanılan reklamsız sürenin bitiş zamanı</li>
+  <li>Günün yemeği rotasyonu için tarih bilgisi</li>
+</ul>
 
-    <h2>Advertising</h2>
-    <p>Dishpedia uses Google AdMob to display advertisements (banner ads, interstitial ads, rewarded ads, and native ads). Google AdMob may collect certain device information and use advertising identifiers to serve personalized or non-personalized ads, depending on your consent preferences.</p>
-    <p>For users in the European Economic Area (EEA), the app uses Google's User Messaging Platform (UMP) to obtain consent before showing personalized ads, in compliance with GDPR.</p>
-    <p>For more information on how Google uses data, please visit: <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a> and <a href="https://support.google.com/admob/answer/6128543" target="_blank">How Google uses information from sites or apps that use our services</a>.</p>
+<h3>2.2 Reklam ağı tarafından işlenen veriler</h3>
+<p>
+  Uygulama, reklamları <strong>Yandex Mobile Ads SDK</strong> (Yango Ads / Yandex
+  Reklam Ağı) aracılığıyla gösterir. Reklam gösterimi için SDK, reklam talebi
+  sırasında aşağıdaki verileri işleyebilir:
+</p>
+<table>
+  <tr><th>Veri</th><th>Amaç</th></tr>
+  <tr><td>Reklam kimliği (Google Advertising ID / Yandex reklam kimliği)</td>
+      <td>Reklam sıklığı sınırlaması, ölçüm, (onay verdiyseniz) kişiselleştirme</td></tr>
+  <tr><td>IP adresi ve bundan çıkarılan yaklaşık konum (ülke/şehir düzeyi)</td>
+      <td>Bölgeye uygun reklam seçimi, sahtecilik önleme</td></tr>
+  <tr><td>Cihaz modeli, işletim sistemi sürümü, ekran ölçüleri, dil</td>
+      <td>Reklamın doğru boyutta ve dilde gösterilmesi</td></tr>
+  <tr><td>Reklam gösterim, görüntülenme ve tıklama olayları</td>
+      <td>Ölçüm ve yayıncı raporlaması</td></tr>
+  <tr><td>Uygulama adı ve sürümü</td><td>Raporlama</td></tr>
+</table>
+<p>
+  Uygulama <strong>hassas konum (GPS) izni istemez</strong> ve konum servislerine
+  erişmez. Kamera, mikrofon, kişiler, takvim, arama kaydı, SMS ve dosya izinleri
+  de istenmez. “Kamerayla tara” özelliğinde fotoğrafı cihazınızın kendi kamera
+  uygulaması çeker; bu yüzden uygulamanın kamera iznine ihtiyacı yoktur.
+</p>
+<p>
+  Yandex'in reklam verilerini nasıl işlediği hakkında ayrıntılı bilgi:
+  <a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener">yandex.com/legal/confidential</a>
+</p>
 
-    <h2>Third-Party Services</h2>
-    <p>The app uses the following third-party services that may collect data:</p>
-    <p><strong>Google AdMob</strong> — for serving advertisements. AdMob may collect device identifiers, IP address, and usage data for ad delivery and analytics purposes.</p>
+<h3>2.3 Kamerayla malzeme tanıma (isteğe bağlı)</h3>
+<p>
+  “Kamerayla tara” özelliğini kullandığınızda çektiğiniz ya da galeriden seçtiğiniz
+  fotoğraf, içindeki malzemelerin tanınabilmesi için küçültülerek internet üzerinden
+  sunucumuza (Cloudflare Workers), oradan da <strong>Google'ın Gemini yapay zekâ
+  hizmetine</strong> iletilir. Fotoğraf kendi sunucumuzda <strong>saklanmaz</strong>,
+  hesabınızla ya da kimliğinizle ilişkilendirilmez ve tarafımızca reklam amacıyla
+  kullanılmaz. Bu işlem sırasında fotoğraf Türkiye dışındaki sunuculara aktarılabilir.
+</p>
+<p>
+  Google, bu hizmete gönderilen içeriği kendi şartları uyarınca ürün ve hizmetlerini
+  geliştirmek için kullanabilir; bu içerik Google'ın insan incelemecileri tarafından
+  görülebilir. Bu nedenle fotoğrafta <strong>yüz, kimlik belgesi ya da başka kişisel
+  bilgi bulunmamasına dikkat ediniz</strong>. Ayrıntılı bilgi:
+  <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">ai.google.dev/gemini-api/terms</a>
+</p>
+<p>
+  Fotoğraf yalnızca siz bu özelliği kullandığınızda gönderilir ve ilk kullanımda
+  bunu bildiren bir pencere gösterilir; özelliği kullanmazsanız hiçbir fotoğraf
+  cihazınızdan çıkmaz. Günlük ücretsiz tarama sayısı yalnızca cihazınızda tutulur.
+</p>
 
-    <h2>Children's Privacy</h2>
-    <p>Dishpedia is not directed at children under the age of 13. We do not knowingly collect personal information from children. The app's content (recipes and food history) is suitable for all ages.</p>
+<h3>2.4 İşlenmeyen veriler</h3>
+<p>
+  Ad, soyad, e‑posta, telefon numarası, adres, ödeme bilgisi, sağlık verisi,
+  kişi listesi ve ses <strong>toplanmaz</strong>. Fotoğraf yalnızca 2.3'te
+  anlatılan “Kamerayla tara” özelliğini kullandığınızda işlenir. Uygulamada analitik
+  (kullanım istatistiği) aracı <strong>bulunmamaktadır</strong>; bu durum
+  değişirse bu sayfa güncellenecektir.
+</p>
 
-    <h2>Data Security</h2>
-    <p>Since we do not collect or store personal data on our servers, there is minimal risk to your personal information. All user-generated content (bookmarks, notes, shopping lists) remains on your device.</p>
+<h2>3. Onayınız (KVKK / GDPR)</h2>
+<p>
+  Uygulamayı ilk açtığınızda, reklamlar için kişisel verilerinizin işlenmesine
+  onay verip vermediğinizi soran bir pencere görürsünüz. Kararınız cihazınızda
+  saklanır ve her açılışta reklam ağına yeniden iletilir.
+</p>
+<ul>
+  <li><strong>Kabul ederseniz:</strong> reklamlar ilgi alanlarınıza göre
+      kişiselleştirilebilir.</li>
+  <li><strong>Reddederseniz:</strong> uygulama çalışmaya devam eder, yalnızca
+      kişiselleştirilmemiş (bağlama dayalı) reklam gösterilir.</li>
+</ul>
+<p>
+  Kararınızı istediğiniz zaman <strong>Ayarlar → Gizlilik seçenekleri</strong>
+  bölümünden değiştirebilirsiniz. Ayrıca Android'de
+  <em>Ayarlar → Google → Reklamlar</em> yolundan reklam kimliğinizi sıfırlayabilir
+  veya silebilirsiniz.
+</p>
 
-    <h2>Your Choices</h2>
-    <p>You can reset your advertising identifier or opt out of personalized advertising through your device settings. You can also watch a rewarded ad in the app to enjoy an ad-free experience for a limited time.</p>
+<h2>4. Ödüllü reklam</h2>
+<p>
+  İsterseniz bir video reklam izleyerek belirli bir süre reklamsız kullanım
+  kazanabilirsiniz. Bu tamamen isteğe bağlıdır; izlemezseniz uygulamanın hiçbir
+  özelliği kapanmaz. Kazanılan sürenin bitiş zamanı yalnızca cihazınızda tutulur.
+</p>
 
-    <h2>Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated date.</p>
+<h2>5. Veriler ne kadar saklanır?</h2>
+<ul>
+  <li><strong>Cihaz içi veriler:</strong> siz silene veya uygulamayı kaldırana kadar.
+      Ayarlar'daki ilgili seçeneklerle son görüntülenenleri ve listeleri
+      temizleyebilirsiniz.</li>
+  <li><strong>Reklam verileri:</strong> Yandex'in kendi saklama süreleri geçerlidir;
+      bkz. yukarıdaki bağlantı.</li>
+  <li><strong>Tarama fotoğrafları:</strong> kendi sunucumuzda saklanmaz. Google'a
+      iletilen içerik için Google'ın kendi saklama süreleri geçerlidir; bkz. 2.3'teki
+      bağlantı.</li>
+</ul>
 
-    <h2>Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy, please contact us at:</p>
-    <p><strong>Email:</strong> nihangokdemir@gmail.com</p>
+<h2>6. Haklarınız</h2>
+<p>
+  KVKK m.11 ve GDPR m.15–22 kapsamında; verilerinizin işlenip işlenmediğini
+  öğrenme, bilgi talep etme, düzeltilmesini veya silinmesini isteme, işlemeye
+  itiraz etme ve onayınızı geri çekme haklarına sahipsiniz.
+</p>
+<p>
+  Size ait hiçbir veriyi kendi sunucumuzda tutmadığımız için, cihazınızdaki verileri
+  <strong>uygulamayı kaldırarak</strong> veya <em>Android Ayarları → Uygulamalar →
+  Dishpedia → Depolama → Verileri temizle</em> ile kendiniz tamamen silebilirsiniz.
+  Reklam tarafındaki talepleriniz için bize yazabilir ya da doğrudan Yandex'e
+  başvurabilirsiniz. “Kamerayla tara” ile gönderilen fotoğraflara ilişkin
+  talepleriniz için bize yazabilir ya da doğrudan Google'a başvurabilirsiniz.
+</p>
+
+<h2>7. Çocuklar</h2>
+<p>
+  Dishpedia 13 yaşın altındaki çocuklara yönelik değildir ve bilerek bu yaş
+  grubundan veri toplamaz. Uygulama Google Play'de "Herkes" derecesindedir.
+  “Kamerayla tara” özelliği 18 yaşından küçükler için değildir.
+</p>
+
+<h2>8. Güvenlik</h2>
+<p>
+  Uygulama verilerinizi cihazınızın uygulama sanal alanında (app sandbox) saklar;
+  başka uygulamalar erişemez. Uygulamanın ağ üzerinden yaptığı işlemler şunlardır
+  ve tamamı HTTPS üzerinden gerçekleşir:
+</p>
+<ul>
+  <li>reklam talepleri ve reklam içeriği;</li>
+  <li>uygulamanın güncel olup olmadığının denetimi (kişisel veri gönderilmez);</li>
+  <li>Google Play üzerinden yapılan satın alma işlemleri (ödeme bilgilerinizi
+      görmeyiz ve saklamayız);</li>
+  <li>“Kamerayla tara” özelliğini kullandığınızda seçtiğiniz fotoğraf (bkz. 2.3).</li>
+</ul>
+
+<h2>9. Kullanılan izinler</h2>
+<table>
+  <tr><th>İzin</th><th>Neden gerekli</th></tr>
+  <tr><td><code>INTERNET</code></td><td>Reklam yükleme, sürüm denetimi, satın alma,
+      kamerayla malzeme tanıma</td></tr>
+  <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Bağlantı yokken gereksiz reklam isteği yapmamak</td></tr>
+  <tr><td><code>com.google.android.gms.permission.AD_ID</code></td>
+      <td>Reklam SDK'sı tarafından bildirilir; reklam kimliğinin okunmasını sağlar
+          (onay vermezseniz kişiselleştirme için kullanılmaz)</td></tr>
+  <tr><td><code>POST_NOTIFICATIONS</code></td>
+      <td>Pişirme sayacı bittiğinde bildirim göstermek; izin vermezseniz uygulama
+          çalışmaya devam eder</td></tr>
+</table>
+
+<h2>10. Değişiklikler</h2>
+<p>
+  Bu politika değiştiğinde bu sayfadaki "Son güncelleme" tarihi yenilenir. Önemli
+  değişikliklerde uygulama içinde bilgilendirme yapılır.
+</p>
+
+<hr>
+
+<h1 id="en" style="margin-top:44px">Dishpedia — Privacy Policy (English)</h1>
+<p class="meta">Last updated: <strong>6 December 2026</strong></p>
+
+<div class="card">
+  <strong>In short:</strong> Dishpedia requires no account, collects no name or
+  e‑mail, and sends none of your recipe data to a server. Favourites, shopping list
+  and preferences stay <strong>on your device only</strong>. The app shows ads served
+  by <strong>Yandex Mobile Ads (Yango Ads)</strong>, and it <strong>asks for your
+  consent on first launch</strong> before any personal data is processed for them.
+  If you use the optional <strong>“Scan with camera”</strong> feature, the photo you
+  choose is sent over the internet to Google's Gemini AI service so that the
+  ingredients can be recognised (see 2.3).
 </div>
 
-<!-- TÜRKÇE -->
-<div id="tr" class="lang-section">
-    <h1>Dishpedia — Gizlilik Politikası</h1>
-    <p class="date">Son güncelleme: 13 Ağustos 2026</p>
+<h2>1. Controller and contact</h2>
+<p>
+  The app is published on Google Play by <strong>Nihan GÖKDEMİR</strong>.
+  For any privacy question or data‑subject request:
+  <a href="mailto:mehmetgokdemir@gmail.com">mehmetgokdemir@gmail.com</a>
+</p>
 
-    <h2>Giriş</h2>
-    <p>Dishpedia ("biz", "uygulama"), Nihan Gökdemir tarafından geliştirilen bir yemek ansiklopedisi uygulamasıdır. Gizliliğinize saygı duyuyor ve uygulamamız aracılığıyla toplanan bilgileri korumayı taahhüt ediyoruz. Bu Gizlilik Politikası hangi verileri topladığımızı, nasıl kullandığımızı ve seçeneklerinizi açıklar.</p>
+<h2>2. What data is processed?</h2>
+<h3>2.1 Stored only on your device</h3>
+<p>
+  Favourites, shopping‑list entries, recently viewed dishes, language/theme/serving
+  preferences, your advertising consent choice, the expiry time of any ad‑free
+  period earned from a rewarded ad, and the date used for the "dish of the day"
+  rotation. These are kept in a local database and preference file, are
+  <strong>never uploaded</strong>, and are deleted when you uninstall the app.
+</p>
 
-    <h2>Topladığımız Veriler</h2>
-    <p>Dishpedia %100 çevrimdışı çalışacak şekilde tasarlanmıştır ve herhangi bir kullanıcı hesabı veya giriş gerektirmez. Adınız, e-posta adresiniz, telefon numaranız veya konumunuz gibi hiçbir kişisel bilgiyi toplamıyor, saklamıyor veya iletmiyoruz.</p>
-    <p>Tüm tarif verileri, yer imleri, defterler ve alışveriş listeleri cihazınızda yerel olarak saklanır ve hiçbir zaman herhangi bir sunucuya gönderilmez.</p>
+<h3>2.2 Processed by the advertising network</h3>
+<p>
+  Ads are delivered through the <strong>Yandex Mobile Ads SDK</strong>. For each ad
+  request it may process: the advertising identifier, your IP address and the
+  approximate (country/city‑level) location derived from it, device model, OS
+  version, screen metrics, language, and ad impression/click events.
+  The app does <strong>not</strong> request precise (GPS) location, camera,
+  microphone, contacts, calendar, SMS or file permissions. For “Scan with camera”
+  the photo is taken by your device's own camera app, so the app needs no camera
+  permission.
+  See <a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener">yandex.com/legal/confidential</a>.
+</p>
 
-    <h2>Reklamlar</h2>
-    <p>Dishpedia, reklam göstermek için Google AdMob kullanır (banner reklamlar, geçiş reklamları, ödüllü reklamlar ve yerel reklamlar). Google AdMob, onay tercihlerinize bağlı olarak kişiselleştirilmiş veya kişiselleştirilmemiş reklamlar sunmak için belirli cihaz bilgilerini toplayabilir ve reklam tanımlayıcılarını kullanabilir.</p>
-    <p>Avrupa Ekonomik Alanı'ndaki (AEA) kullanıcılar için uygulama, GDPR uyumluluğu kapsamında kişiselleştirilmiş reklamlar göstermeden önce onay almak üzere Google'ın Kullanıcı Mesajlaşma Platformu'nu (UMP) kullanır.</p>
-    <p>Google'ın verileri nasıl kullandığı hakkında daha fazla bilgi için: <a href="https://policies.google.com/privacy" target="_blank">Google Gizlilik Politikası</a> ve <a href="https://support.google.com/admob/answer/6128543" target="_blank">Google'ın hizmetlerimizi kullanan sitelerden veya uygulamalardan gelen bilgileri nasıl kullandığı</a>.</p>
+<h3>2.3 Ingredient recognition by camera (optional)</h3>
+<p>
+  When you use the “Scan with camera” feature, the photo you take or pick from your
+  gallery is downscaled and sent over the internet to our server (Cloudflare Workers)
+  and from there to <strong>Google's Gemini AI service</strong>, so that the
+  ingredients in it can be recognised. The photo is <strong>not stored</strong> on our
+  server, is not linked to an account or to your identity, and is not used by us for
+  advertising. During this processing the photo may be transferred to servers outside
+  your country.
+</p>
+<p>
+  Google may use content submitted to this service to improve its products and
+  services in accordance with its own terms, and that content may be seen by Google's
+  human reviewers. Please <strong>make sure the photo does not contain faces, identity
+  documents or other personal information</strong>. Details:
+  <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">ai.google.dev/gemini-api/terms</a>
+</p>
+<p>
+  A photo is sent only when you use this feature, and a notice is shown the first time
+  you do; if you do not use it, no photo ever leaves your device. The daily free‑scan
+  counter is kept only on your device.
+</p>
 
-    <h2>Üçüncü Taraf Hizmetler</h2>
-    <p>Uygulama, veri toplayabilecek aşağıdaki üçüncü taraf hizmeti kullanır:</p>
-    <p><strong>Google AdMob</strong> — reklam sunmak için. AdMob, reklam dağıtımı ve analiz amacıyla cihaz tanımlayıcıları, IP adresi ve kullanım verilerini toplayabilir.</p>
+<h3>2.4 Not collected</h3>
+<p>
+  No name, e‑mail, phone number, address, payment data, health data, contacts or
+  audio. Photos are processed only when you use the “Scan with camera” feature
+  described in 2.3. The app currently contains <strong>no analytics SDK</strong>;
+  this page will be updated if that changes.
+</p>
 
-    <h2>Çocukların Gizliliği</h2>
-    <p>Dishpedia 13 yaşın altındaki çocuklara yönelik değildir. Çocuklardan bilerek kişisel bilgi toplamıyoruz. Uygulamanın içeriği (tarifler ve yemek tarihi) her yaş için uygundur.</p>
+<h2>3. Your consent (GDPR / KVKK)</h2>
+<p>
+  On first launch you are asked whether you consent to processing of personal data
+  for advertising. Your choice is stored on the device and re‑sent to the ad network
+  on every launch. If you decline, the app keeps working and only
+  non‑personalised (contextual) ads are shown. You can change your decision at any
+  time under <strong>Settings → Privacy options</strong>, and you can reset or delete
+  your advertising ID under <em>Android Settings → Google → Ads</em>.
+</p>
 
-    <h2>Veri Güvenliği</h2>
-    <p>Sunucularımızda kişisel veri toplamadığımız veya saklamadığımız için kişisel bilgilerinize yönelik risk minimumdur. Tüm kullanıcı tarafından oluşturulan içerik (yer imleri, notlar, alışveriş listeleri) cihazınızda kalır.</p>
+<h2>4. Rewarded ads</h2>
+<p>
+  You may optionally watch a video ad to earn a temporary ad‑free period. This is
+  entirely voluntary; no feature is withheld if you do not.
+</p>
 
-    <h2>Tercihleriniz</h2>
-    <p>Cihaz ayarlarınız üzerinden reklam tanımlayıcınızı sıfırlayabilir veya kişiselleştirilmiş reklamları devre dışı bırakabilirsiniz. Ayrıca uygulamada ödüllü bir reklam izleyerek sınırlı bir süre reklamsız deneyimin tadını çıkarabilirsiniz.</p>
+<h2>5. Retention</h2>
+<p>
+  On‑device data is kept until you delete it or uninstall the app. Advertising data
+  is retained according to Yandex's own policy. Scan photos are not stored on our
+  server; content forwarded to Google is retained according to Google's own policy
+  (see the link in 2.3).
+</p>
 
-    <h2>Bu Politikadaki Değişiklikler</h2>
-    <p>Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Herhangi bir değişiklik, güncellenmiş tarihle birlikte bu sayfaya yansıtılacaktır.</p>
+<h2>6. Your rights</h2>
+<p>
+  You have the rights of access, rectification, erasure, restriction, objection and
+  withdrawal of consent under GDPR Art. 15–22 and Turkish KVKK Art. 11. Because we
+  hold no data on any server, you can erase everything yourself by uninstalling the
+  app or clearing its storage. For advertising‑side requests, contact us or Yandex
+  directly. For requests about photos sent with “Scan with camera”, contact us or
+  Google directly.
+</p>
 
-    <h2>İletişim</h2>
-    <p>Bu Gizlilik Politikası hakkında sorularınız varsa lütfen bizimle iletişime geçin:</p>
-    <p><strong>E-posta:</strong> nihangokdemir@gmail.com</p>
+<h2>7. Children</h2>
+<p>
+  Dishpedia is not directed at children under 13 and does not knowingly collect data
+  from them. The “Scan with camera” feature is not intended for anyone under 18.
+</p>
+
+<h2>8. Changes</h2>
+<p>
+  The "last updated" date above changes whenever this policy does. Material changes
+  are also announced inside the app.
+</p>
+
+<footer>
+  © 2026 Nihan GÖKDEMİR · Dishpedia ·
+  <a href="mailto:mehmetgokdemir@gmail.com">mehmetgokdemir@gmail.com</a>
+</footer>
+
 </div>
-
-<script>
-function switchLang(lang) {
-    document.querySelectorAll('.lang-section').forEach(s => s.classList.remove('active'));
-    document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
-    document.getElementById(lang).classList.add('active');
-    document.querySelector('[onclick="switchLang(\'' + lang + '\')"]').classList.add('active');
-    document.documentElement.lang = lang === 'tr' ? 'tr' : 'en';
-}
-</script>
-
 </body>
 </html>
