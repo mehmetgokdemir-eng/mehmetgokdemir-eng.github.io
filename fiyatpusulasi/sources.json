@@ -1,0 +1,158 @@
+{
+  "version": 8,
+  "updated": "2026-12-13",
+  "note": "Fiyat Pusulası kaynak kuralları. Bir site değişince bu dosyayı GitHub Pages'te güncelleyin ve version değerini 1 artırın; uygulamalar bir sonraki açılışta yeni kuralı alır.",
+  "sources": {
+    "macrocenter": {
+      "name": "Macrocenter",
+      "kind": "market",
+      "enabled": true,
+      "type": "json",
+      "base": "https://www.macrocenter.com.tr",
+      "searchUrl": "https://www.macrocenter.com.tr/rest/search/screens/products?q={q}",
+      "siteSearchUrl": "https://www.macrocenter.com.tr/arama?q={q}",
+      "json": {
+        "list": "data.searchInfo.storeProductInfos",
+        "filterField": "status",
+        "filterValue": "IN_SALE",
+        "title": "name",
+        "brand": "brand.name",
+        "price": "shownPrice",
+        "priceDivide": 100,
+        "image": "images.0.urls.PRODUCT_DETAIL",
+        "url": "{base}/{prettyName}",
+        "unitPrice": "unitPrice",
+        "discount": "discountRate"
+      }
+    },
+    "bizimtoptan": {
+      "name": "Bizim Toptan",
+      "kind": "market",
+      "enabled": true,
+      "type": "html",
+      "base": "https://www.bizimtoptan.com.tr",
+      "searchUrl": "https://www.bizimtoptan.com.tr/search?q={q}",
+      "siteSearchUrl": "https://www.bizimtoptan.com.tr/search?q={q}",
+      "html": {
+        "productHref": "^/[^/?#]+-[^/?#]+$",
+        "skipHref": "^/(search|login|customer|pages|s/|support|markalar|magazalar|cok-satanlar|horeca|cart)"
+      }
+    },
+    "mopas": {
+      "name": "Mopaş",
+      "kind": "market",
+      "enabled": true,
+      "type": "html",
+      "base": "https://mopas.com.tr",
+      "searchUrl": "https://mopas.com.tr/search?q={q}",
+      "siteSearchUrl": "https://mopas.com.tr/search?q={q}",
+      "html": {
+        "productHref": "/p/\\d+"
+      }
+    },
+    "hepsiburada": {
+      "name": "Hepsiburada",
+      "kind": "web",
+      "enabled": true,
+      "type": "link",
+      "note": "Hepsiburada uygulamadan gelen otomatik istekleri reddediyor (403); yalnızca 'Sitede ara' bağlantısı gösterilir.",
+      "base": "https://www.hepsiburada.com",
+      "siteSearchUrl": "https://www.hepsiburada.com/ara?q={q}"
+    },
+    "trendyol": {
+      "name": "Trendyol",
+      "kind": "web",
+      "enabled": true,
+      "type": "link",
+      "note": "Trendyol otomatik erişime izin vermiyor; yalnızca 'Sitede ara' bağlantısı gösterilir.",
+      "base": "https://www.trendyol.com",
+      "siteSearchUrl": "https://www.trendyol.com/sr?q={q}"
+    },
+    "n11": {
+      "name": "n11",
+      "kind": "web",
+      "enabled": true,
+      "type": "html",
+      "base": "https://www.n11.com",
+      "searchUrl": "https://www.n11.com/arama?q={q}",
+      "siteSearchUrl": "https://www.n11.com/arama?q={q}",
+      "html": { "productHref": "/urun/[^?#]+-\\d+", "lowestPrice": true }
+    },
+    "apple": {
+      "name": "Apple (resmi)",
+      "kind": "web",
+      "enabled": true,
+      "type": "html",
+      "onlyIf": "iphone",
+      "official": true,
+      "base": "https://www.apple.com",
+      "searchUrl": "https://www.apple.com/tr/shop/buy-iphone",
+      "siteSearchUrl": "https://www.apple.com/tr/shop/buy-iphone",
+      "html": { "titleSelector": "h3", "productHref": "/shop/buy-iphone/[a-z0-9-]+$", "requireHref": true, "strict": true, "titleStrip": "\\s*-\\s*YEN[İI]$", "order": ["heuristic"] }
+    },
+    "web": {
+      "name": "Cimri",
+      "kind": "web",
+      "enabled": true,
+      "type": "html",
+      "base": "https://www.cimri.com",
+      "searchUrl": "https://www.cimri.com/arama?q={q}",
+      "siteSearchUrl": "https://www.cimri.com/arama?q={q}",
+      "html": {
+        "titleSelector": "h3",
+        "productHref": ",\\d+$",
+        "sellers": true
+      }
+    }
+  },
+  "synonyms": [
+    { "from": ["üçü bir arada", "üçü 1 arada", "üç bir arada", "3 ü 1 arada", "3'ü 1 arada", "3ü 1 arada", "3 ü1 arada", "3 bir arada", "3'ü bir arada", "3ü bir arada"], "to": ["3ü1 arada", "3'ü 1 arada"] },
+    { "from": ["ikisi bir arada", "ikisi 1 arada", "iki bir arada", "2 si 1 arada", "2'si 1 arada", "2si 1 arada", "2 bir arada", "2'si bir arada"], "to": ["2si1 arada", "2'si 1 arada"] },
+    { "from": ["nescafé"], "to": ["nescafe"] }
+  ],
+  "ai": {
+    "endpoint": "https://fiyatpusulasi-ai.mehmetgokdemir.workers.dev",
+    "dailyFree": 2,
+    "rewardBonus": 5,
+    "enabled": true,
+    "priceSearch": false
+  },
+  "aktuel": {
+    "note": "Aktüel günleri: 0=Pazar 1=Pazartesi ... 6=Cumartesi. Bir market gününü değiştirirse sadece burayı düzeltin ve version değerini artırın.",
+    "markets": {
+      "bim": {
+        "name": "BİM",
+        "type": "bim",
+        "base": "https://www.bim.com.tr",
+        "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx",
+        "days": { "2": "Salı aktüeli", "3": "Çarşamba aktüeli", "5": "Cuma aktüeli", "0": "Pazar aktüeli" }
+      },
+      "a101": {
+        "name": "A101",
+        "type": "link",
+        "base": "https://www.a101.com.tr",
+        "url": "https://www.a101.com.tr/afisler",
+        "days": { "4": "Aldın Aldın", "6": "Haftanın Yıldızları" }
+      },
+      "sok": {
+        "name": "ŞOK",
+        "type": "html",
+        "base": "https://www.sokmarket.com.tr",
+        "url": "https://www.sokmarket.com.tr/indirimli-urunler-cms-pl1",
+        "linkUrl": "https://www.sokmarket.com.tr/indirimli-urunler-cms-pl1",
+        "html": { "productHref": "-p-\\d+$", "lowestPrice": true },
+        "days": { "3": "Haftanın Fırsatları", "6": "Cumartesi Fırsatları" }
+      }
+    }
+  },
+  "storeLinks": {
+    "note": "Fiyatı okunamayan marketler için arama sonuçlarının altında gösterilen bağlantılar. {q} aranan ürünle değiştirilir. app:true olanlarda ürün araması yapılamaz, uygulama sayfası açılır.",
+    "items": [
+      { "id": "cagri", "name": "Çağrı", "url": "https://www.cagri.com/arama?isim={q}" },
+      { "id": "onur", "name": "Onur", "url": "https://www.onur360.com/Arama?1&kelime={q}" },
+      { "id": "kiler", "name": "Kiler", "url": "https://www.google.com/search?q=site%3Akiler.com.tr+{q}", "via": "Google ile" },
+      { "id": "file", "name": "File", "app": true, "url": "https://play.google.com/store/search?q=File%20Market&c=apps", "iosUrl": "https://apps.apple.com/tr/app/id1560295991" },
+      { "id": "metro", "name": "Metro", "app": true, "url": "https://play.google.com/store/search?q=Metro%20T%C3%BCrkiye&c=apps", "iosUrl": "https://apps.apple.com/tr/search?term=Metro%20T%C3%BCrkiye" }
+    ]
+  }
+}
