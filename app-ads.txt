@@ -6,7 +6,6 @@ yango-ads.com, 330704023, DIRECT
 yandex.com, 330704023, DIRECT
 bigo.sg, eht3745jzn, DIRECT
 google.com, pub-6166144150941943, DIRECT, f08c47fec0942fa0
-
 # --- RESELLER ---
 e-planning.net, 2f3a04630ba9ba3f, RESELLER, c1ba615865ed87b2
 pubmatic.com, 165157, RESELLER, 5d62403b186f2ace
